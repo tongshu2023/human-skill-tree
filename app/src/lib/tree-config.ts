@@ -36,7 +36,7 @@ const phase1 = centerRow(
   Y_GAP
 );
 
-// Phase 2: University (8 nodes)
+// Phase 2: University (9 nodes)
 const phase2 = centerRow(
   [
     "02-ai-ml-learning",
@@ -45,6 +45,7 @@ const phase2 = centerRow(
     "02-humanities-social-tutor",
     "02-medical-health-tutor",
     "02-music-arts",
+    "02-programming-beginner",
     "02-stem-tutor",
     "02-university-guide",
   ],
@@ -127,6 +128,7 @@ export const initialEdges: Edge[] = [
   { id: "e-sci-med", source: "01-k12-sciences", target: "02-medical-health-tutor", style: { stroke: "#60a5fa", strokeWidth: 1.5, opacity: 0.4 } },
   { id: "e-math-biz", source: "01-k12-mathematics", target: "02-business-economics-tutor", style: { stroke: "#60a5fa", strokeWidth: 1.5, opacity: 0.4 } },
   { id: "e-math-aiml", source: "01-k12-mathematics", target: "02-ai-ml-learning", style: { stroke: "#60a5fa", strokeWidth: 1.5, opacity: 0.4 } },
+  { id: "e-math-prog", source: "01-k12-mathematics", target: "02-programming-beginner", style: { stroke: "#60a5fa", strokeWidth: 1.5, opacity: 0.4 } },
   // Phase 2 → Phase 3
   { id: "e-stem-research", source: "02-stem-tutor", target: "03-research-methodology", style: { stroke: "#34d399", strokeWidth: 1.5, opacity: 0.4 } },
   { id: "e-stem-data", source: "02-stem-tutor", target: "03-data-analysis-stats", style: { stroke: "#34d399", strokeWidth: 1.5, opacity: 0.4 } },
@@ -136,6 +138,7 @@ export const initialEdges: Edge[] = [
   // Phase 3 → Phase 4
   { id: "e-research-tech", source: "03-research-methodology", target: "04-tech-career", style: { stroke: "#fbbf24", strokeWidth: 1.5, opacity: 0.4 } },
   { id: "e-aiml-tech", source: "02-ai-ml-learning", target: "04-tech-career", style: { stroke: "#fbbf24", strokeWidth: 1.5, opacity: 0.4 } },
+  { id: "e-prog-tech", source: "02-programming-beginner", target: "04-tech-career", style: { stroke: "#fbbf24", strokeWidth: 1.5, opacity: 0.4 } },
   { id: "e-data-finance", source: "03-data-analysis-stats", target: "04-finance-career", style: { stroke: "#fbbf24", strokeWidth: 1.5, opacity: 0.4 } },
   { id: "e-writing-consulting", source: "03-academic-writing", target: "04-consulting-career", style: { stroke: "#fbbf24", strokeWidth: 1.5, opacity: 0.4 } },
   { id: "e-research-career", source: "03-research-methodology", target: "04-career-navigator", style: { stroke: "#fbbf24", strokeWidth: 1.5, opacity: 0.4 } },
